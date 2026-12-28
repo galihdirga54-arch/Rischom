@@ -7,7 +7,8 @@
   "environment": "*",
   "entrypoints": {
     "main": ["dev.rischom.Rischom"],
-    "client": ["dev.rischom.client.RischomClient"]
+    "client": ["dev.rischom.client.RischomClient"],
+    "modmenu": ["dev.rischom.client.ui.RischomModMenu"]
   },
   "depends": {
     "fabricloader": ">=0.19.5",
