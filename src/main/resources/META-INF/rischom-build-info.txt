@@ -1,0 +1,2 @@
+RISCHOM source resource marker.
+The Gradle JAR task generates META-INF/MANIFEST.MF during packaging.
