@@ -2,15 +2,20 @@
 
 ## M0 — Foundation (in progress)
 - [x] Establish repository and reference-audit notes
-- [ ] Add validated Fabric/Gradle source scaffold
-- [ ] Confirm exact Minecraft 26.2 mappings and dependency coordinates
-- [ ] First compile and smoke-test on a clean client
+- [x] Add initial Fabric/Gradle source scaffold
+- [x] Select Minecraft 26.2 dependency coordinates and Java 25 toolchain
+- [ ] Confirm clean CI build and dependency resolution
+- [ ] Client launch smoke-test
 
-## M1 — Control Center
-- Mod Menu entrypoint
-- Native in-game category navigation and searchable settings
-- Persistent config, reset-to-default, import/export and feature status
-- No chat-based settings workflow
+## M1 — Control Center (in progress)
+- [x] Mod Menu entrypoint
+- [x] Initial in-game category navigation
+- [x] Persistent master switches for feature domains
+- [ ] Searchable settings and per-feature controls
+- [ ] Reset-to-default and invalid-config recovery
+- [ ] Import/export
+- [ ] Verify layout and persistence in a running client
+- [ ] No chat-based settings workflow
 
 ## M2 — Animation Core
 - Animation data schema and parser
