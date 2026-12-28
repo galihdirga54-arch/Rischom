@@ -13,8 +13,7 @@ RISCHOM is an original implementation guided by a structural and API-surface aud
 - Fabric Loader: **0.19.5**
 - Fabric API: **0.161.2+26.2**
 - Gradle: **9.6.1** (CI-pinned)
-
-These are the project's selected 26.2 build coordinates. CI validates dependency resolution and compilation; a green build does not replace in-game verification.
+- Mod Menu: **20.0.5**
 
 ## Project principles
 
@@ -37,6 +36,6 @@ These are the project's selected 26.2 build coordinates. CI validates dependency
 
 ## Current status
 
-M0 foundation and CI scaffolding are in progress. M1 Control Center is planned next. No playable release JAR has been declared yet.
+M0 foundation is scaffolded; first clean CI build and client launch are still unverified. M1 has its first implementation: Mod Menu entrypoint, category navigation, master switches per feature domain, and a properties-based persistent config. The UI has not yet been verified in a running Minecraft client, and reset/search/import-export plus per-feature controls remain future M1 work.
 
 See [ROADMAP.md](ROADMAP.md), [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), [docs/REFERENCE_AUDIT.md](docs/REFERENCE_AUDIT.md), and [docs/BUILD_STATUS.md](docs/BUILD_STATUS.md).
