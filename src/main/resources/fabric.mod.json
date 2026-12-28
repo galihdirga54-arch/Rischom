@@ -6,7 +6,8 @@
   "description": "A modular all-in-one visual and gameplay enhancement mod.",
   "environment": "*",
   "entrypoints": {
-    "main": ["dev.rischom.Rischom"]
+    "main": ["dev.rischom.Rischom"],
+    "client": ["dev.rischom.client.RischomClient"]
   },
   "depends": {
     "fabricloader": ">=0.19.5",
